@@ -7,6 +7,6 @@ Here are some of the images of the project:<br>
 <br>
 <img width="640" height="414" alt="back" src="https://github.com/user-attachments/assets/640b3946-c30a-4d75-a45c-bdc4026be4c2" />
 
-For the prices, I couldn't really find all the parts, so I made it up from supposed prices, but from what I found, it would be around (15-25 USD [without shipping included]):
+For the prices, I couldn't really find all the parts, so I made it up from supposed prices, but from what I found, it would be around (15-25 USD):
 <img width="1401" height="912" alt="Prices" src="https://github.com/user-attachments/assets/735ac971-c277-4499-b4d8-61cfae3b5f1a" />
 <img width="1439" height="496" alt="PricePCB" src="https://github.com/user-attachments/assets/d6816123-1273-4a17-b821-0650918f1273" />
